@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  Halo, I'm FERDIAN
+  Hi, I'm FERDIAN
 </h1>
 
 <h3 align="center">
@@ -58,4 +58,16 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" width="45" height="45"/>
   </a>
 
+</p>
+
+<p align="center">
+  <i>⭐ Thanks for visiting!</i>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,php,js,dart,html,css&perline=6" alt="Languages" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,androidstudio,git,github,figma&perline=6" alt="Frameworks and Tools" />
 </p>
