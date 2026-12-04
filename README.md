@@ -12,11 +12,7 @@
 
 <br>
 
-<h3 align="center">
-  Languages and Tools 🌟
-</h3>
-
-<h3 align="center">Languages </h3>
+<h3 align="center">Languages 🌟</h3>
 
 <p align="center">
   <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
@@ -39,7 +35,7 @@
   </a>
 </p>
 
-<h3 align="center">Frameworks & Tools </h3>
+<h3 align="center">Frameworks & Tools 🛠️</h3>
 
 <p align="center">
   <a href="https://laravel.com/" target="_blank" rel="noreferrer">
@@ -51,11 +47,11 @@
   <a href="https://developer.android.com/studio" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" width="48" height="48" />
   </a>
+    <a href="https://react.dev/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=react" alt="React" width="48" height="48" />
+  </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48" />
-  </a>
-  <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="48" height="48" />
   </a>
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="48" height="48" />
@@ -63,5 +59,5 @@
 </p>
 
 <p align="center">
-  <i>⭐ Thanks for visiting!</i>
+  ⭐ Thanks for visiting!
 </p>
