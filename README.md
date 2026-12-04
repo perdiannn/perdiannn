@@ -18,6 +18,9 @@
   <a href="https://isocpp.org/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="48" height="48" />
   </a>
+  <a href="https://www.java.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=java" alt="Java" width="48" height="48" />
+  </a>
   <a href="https://www.php.net/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=php" alt="PHP" width="48" height="48" />
   </a>
@@ -44,13 +47,16 @@
   <a href="https://flutter.dev/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" width="48" height="48" />
   </a>
+  <a href="https://react.dev/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=react" alt="React" width="48" height="48" />
+  </a>
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="48" height="48" />
+  </a>
   <a href="https://developer.android.com/studio" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" width="48" height="48" />
   </a>
-    <a href="https://react.dev/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=react" alt="React" width="48" height="48" />
-  </a>
-    <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="48" height="48" />
   </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
