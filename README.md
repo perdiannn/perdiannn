@@ -58,4 +58,9 @@
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" width="45" height="45"/>
   </a>
 
+  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/android/3DDC84"
+         alt="Android" width="45" height="45"/>
+</a>
+
 </p>
