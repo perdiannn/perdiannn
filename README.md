@@ -50,11 +50,11 @@
     <a href="https://react.dev/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=react" alt="React" width="48" height="48" />
   </a>
+    <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="48" height="48" />
+  </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48" />
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=figma" alt="Figma" width="48" height="48" />
   </a>
 </p>
 
