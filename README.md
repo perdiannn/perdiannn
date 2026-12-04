@@ -3,17 +3,17 @@
 </p>
 
 <h1 align="center">
-  Hi 👋, I'm FERDIAN
+  Halo, I'm FERDIAN
 </h1>
 
 <h3 align="center">
-  🌟 Always Learning and Exploring New Tech! 👨‍💻
+  Always Learning and Exploring New Tech! 👨‍💻
 </h3>
 
 <br>
 
 <h3 align="center">
-  Languages and Tools
+  Languages and Tools 🌟
 </h3>
 
 <p align="center"> 
