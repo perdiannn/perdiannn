@@ -11,7 +11,7 @@
 </h3>
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=8AC926&center=true&vCenter=true&width=500&height=45&lines=Web+Development+Enthusiast;Learning+%7C+Building+%7C+Improving" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=4CC9F0&center=true&vCenter=true&width=500&height=45&lines=Web+Development+Enthusiast;Learning+%7C+Building+%7C+Improving" alt="Typing SVG">
   </a>
 </p>
 
