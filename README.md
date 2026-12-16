@@ -11,7 +11,7 @@
 </h3>
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=8AC926&center=true&vCenter=true&width=500&height=45&lines=Informatics+Management+Student;Web+Development+Enthusiast;Learning+%7C+Building+%7C+Improving" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=8AC926&center=true&vCenter=true&width=500&height=45&lines=Web+Development+Enthusiast;Learning+%7C+Building+%7C+Improving" alt="Typing SVG">
   </a>
 </p>
 
@@ -67,13 +67,6 @@
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=git" alt="Git" width="48" height="48" />
   </a>
-</p>
-
-<h3 align="center">GitHub Statistics 📊</h3>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=perdiannn&show_icons=true&theme=gruvbox&hide_border=true&bg_color=1d2021&title_color=fabd2f&icon_color=8ec07c&text_color=ebdbb2" alt="GitHub Stats">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=perdiannn&layout=compact&theme=gruvbox&hide_border=true&bg_color=1d2021&title_color=fabd2f&text_color=ebdbb2" alt="Top Languages">
 </p>
 
 <p align="center">
